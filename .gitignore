@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+cache/
+*.log
+.env
+.venv/
+venv/
+
+# Local/raw/cache data
+data/copernicus/
+data/sentinel/
+data/*.geojson
+data/*.json
+
+# Generated working outputs
+output/*.html
+output/*.geojson
+output/*.csv
+output/*.png
+
+# Keep portfolio material in docs/images and small examples outside output
+
+

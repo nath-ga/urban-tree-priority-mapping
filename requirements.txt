@@ -1,0 +1,19 @@
+# requirements.txt
+
+pandas
+geopandas
+shapely
+osmnx
+folium
+branca
+numpy
+requests
+
+xarray>=2023.1.0
+netcdf4>=1.6.0
+rasterio
+scipy
+matplotlib
+openmeteo-requests
+requests-cache
+retry-requests
